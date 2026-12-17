@@ -1,0 +1,148 @@
+﻿<igRibbon:XamRibbonWindow x:Class="XamRibbonWindow_CS.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XamRibbonWindow_CS"
+        mc:Ignorable="d"
+        xmlns:igRibbon="http://infragistics.com/Ribbon"
+        Title="XamRibbonWindow" Height="450" Width="800">
+    <igRibbon:RibbonWindowContentHost>
+        <igRibbon:RibbonWindowContentHost.Ribbon>
+            <igRibbon:XamRibbon Theme="Office2013">
+                <igRibbon:XamRibbon.ApplicationMenu2010>
+                    <igRibbon:ApplicationMenu2010 Caption="Caption">
+
+                        <igRibbon:ApplicationMenu2010.Items>
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="S">
+                                <igRibbon:ApplicationMenu2010Item.Header>
+                                    <TextBlock Margin="5,0,0,0"
+                                    Text="Save" />
+                                </igRibbon:ApplicationMenu2010Item.Header>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="A">
+                                <igRibbon:ApplicationMenu2010Item.Header>
+                                    <TextBlock Margin="5,0,0,0"
+                                    Text="SaveAs" />
+                                </igRibbon:ApplicationMenu2010Item.Header>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="O">
+                                <igRibbon:ApplicationMenu2010Item.Header>
+                                    <TextBlock Margin="5,0,0,0"
+                                    Text="Open" />
+                                </igRibbon:ApplicationMenu2010Item.Header>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="C">
+                                <igRibbon:ApplicationMenu2010Item.Header>
+                                    <TextBlock Margin="5,0,0,0"
+                                    Text="Close" />
+                                </igRibbon:ApplicationMenu2010Item.Header>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                            <igRibbon:ApplicationMenu2010Separator />
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="I" Header="Info">
+                                <igRibbon:ApplicationMenu2010Item.Content>
+                                    <Grid Margin="20,0,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="150" />
+                                            <ColumnDefinition Width="150" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel Grid.Column="0">
+                                            <TextBlock Margin="0,20,0,0" Foreground="Black" Text="Properties" />
+                                            <TextBlock Foreground="DarkGray" Text="Size" />
+                                            <TextBlock Foreground="DarkGray" Text="Pages" />
+                                            <TextBlock Foreground="DarkGray" Text="Words" />
+                                            <TextBlock Margin="0,20,0,0" Foreground="Black" Text="RelatedPeople" />
+                                            <TextBlock Foreground="DarkGray" Text="Author" />
+                                            <TextBlock Foreground="DarkGray" Text="LastModifiedBy" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1">
+                                            <TextBlock Margin="0,20,0,0" />
+                                            <TextBlock Foreground="DarkGray" Text="78KB" />
+                                            <TextBlock Foreground="DarkGray" Text="4" />
+                                            <TextBlock Foreground="DarkGray" Text="1908" />
+                                            <TextBlock Margin="0,20,0,0" />
+                                            <TextBlock Foreground="DarkGray" Text="YOU" />
+                                            <TextBlock Foreground="DarkGray" Text="YOU" />
+                                        </StackPanel>
+                                    </Grid>
+                                </igRibbon:ApplicationMenu2010Item.Content>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="R" Header="Recent">
+                                <igRibbon:ApplicationMenu2010Item.Content>
+                                    <Grid Margin="20">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="20" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel Grid.Column="0">
+                                            <TextBlock Margin="20,0,0,0" Foreground="Black" FontWeight="Bold" Text="Text" />
+                                            <igRibbon:ApplicationMenu2010Separator Height="20" />
+                                            <igRibbon:ApplicationMenu2010Item>
+                                                <igRibbon:ApplicationMenu2010Item.Header>
+                                                    <TextBlock Foreground="Black" Text="Text" />
+                                                </igRibbon:ApplicationMenu2010Item.Header>
+                                            </igRibbon:ApplicationMenu2010Item>
+                                            <igRibbon:ApplicationMenu2010Item>
+                                                <igRibbon:ApplicationMenu2010Item.Header>
+                                                    <TextBlock Foreground="Black" Text="Text" />
+                                                </igRibbon:ApplicationMenu2010Item.Header>
+                                            </igRibbon:ApplicationMenu2010Item>
+                                            <igRibbon:ApplicationMenu2010Item>
+                                                <igRibbon:ApplicationMenu2010Item.Header>
+                                                    <TextBlock Foreground="Black" Text="Text" />
+                                                </igRibbon:ApplicationMenu2010Item.Header>
+                                            </igRibbon:ApplicationMenu2010Item>
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="2">
+                                            <TextBlock Margin="20,0,0,0" Foreground="Black" FontWeight="Bold" Text="Text" />
+                                            <igRibbon:ApplicationMenu2010Separator Height="20" />
+                                            <igRibbon:ApplicationMenu2010Item>
+                                                <igRibbon:ApplicationMenu2010Item.Header>
+                                                    <TextBlock Foreground="Black" Text="Text" />
+                                                </igRibbon:ApplicationMenu2010Item.Header>
+                                            </igRibbon:ApplicationMenu2010Item>
+                                            <igRibbon:ApplicationMenu2010Item>
+                                                <igRibbon:ApplicationMenu2010Item.Header>
+                                                    <TextBlock Foreground="Black" Text="Text" />
+                                                </igRibbon:ApplicationMenu2010Item.Header>
+                                            </igRibbon:ApplicationMenu2010Item>
+                                            <igRibbon:ApplicationMenu2010Item>
+                                                <igRibbon:ApplicationMenu2010Item.Header>
+                                                    <TextBlock Foreground="Black" Text="Text" />
+                                                </igRibbon:ApplicationMenu2010Item.Header>
+                                            </igRibbon:ApplicationMenu2010Item>
+                                        </StackPanel>
+                                    </Grid>
+                                </igRibbon:ApplicationMenu2010Item.Content>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                            <igRibbon:ApplicationMenu2010Separator />
+
+                            <igRibbon:ApplicationMenu2010Item KeyTip="T">
+                                <igRibbon:ApplicationMenu2010Item.Header>
+                                    <TextBlock Margin="5,0,0,0"
+                                    Text="ConfigPanelHeader" />
+                                </igRibbon:ApplicationMenu2010Item.Header>
+                            </igRibbon:ApplicationMenu2010Item>
+
+                        </igRibbon:ApplicationMenu2010.Items>
+
+                    </igRibbon:ApplicationMenu2010>
+                </igRibbon:XamRibbon.ApplicationMenu2010>
+
+                <igRibbon:XamRibbon.Tabs>
+                    <igRibbon:RibbonTabItem Header="Home" />
+                    <igRibbon:RibbonTabItem Header="Insert" />
+                </igRibbon:XamRibbon.Tabs>
+            </igRibbon:XamRibbon>
+        </igRibbon:RibbonWindowContentHost.Ribbon>
+    </igRibbon:RibbonWindowContentHost>
+</igRibbon:XamRibbonWindow>
